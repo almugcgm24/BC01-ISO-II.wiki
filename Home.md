@@ -1,1 +1,3 @@
-Welcome to the BC01-ISO-II wiki![Acta-1](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/almuna_gomez_alu_uclm_es/EdlCu-L7nPxCsHsiblhIVAkBLX3D0VX5aqzkGbbZBnmD5w?e=s1BPlW)
+Welcome to the BC01-ISO-II wiki!
+
+
