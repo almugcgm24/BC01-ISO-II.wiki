@@ -8,4 +8,4 @@
 
 ## Actas
 
-Toda la información sobre las actas se puede encontrar en [Actas](https://github.com/almugcgm24/BC01-ISO-II/wiki/Inicio/Actas)
+Toda la información sobre las reuniones del equipo y la toma de decisiones se puede encontrar en [Actas](https://github.com/almugcgm24/BC01-ISO-II/wiki/Actas)
