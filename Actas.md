@@ -7,27 +7,39 @@
 
 ## Sesión 2
 #### 05 – Nov – 2021 
- Con la ayuda de nuestra tutora hemos resuelto las siguientes dudas/complicaciones surgidas durante el desarrollo del proyecto: 
+ Con la ayuda de nuestra tutora hemos resuelto dudas/complicaciones surgidas durante el desarrollo del proyecto. 
 
- 
-
- 
-
-08 – Nov - 2021 
 
 ## Sesión 3
- Se decide que se deben añadir suposiciones a las planteadas en la sesión 1, al igual que modificar algunos datos de las tablas de prioridades y esfuerzos. En el diagrama de CdU unimos a todos los actores el CdU de “Acceder al sistema mediante un software” y hemos relacionado mediante herencia los actores con el usuario.  
+### 08 – Nov - 2021 
 
-FALTA HABLAR DE LA --> wiki,  tabla PUD 
-
- 
-
-15 – Nov - 2021 
-
-Elegir del M.03.01.v.1.10 al menos 3 y poner los requisitos que requieren cada uno, puede ser más de uno  
-
-Ej: testabilidad -> rediseñar clases para que sean más faciles de comprobar con respondabilidades unicas -> aplicar bien los principios SOLID en el diseño de las clases 
+ Se decide que se deben añadir suposiciones a las planteadas en la sesión 1, al igual que modificar algunos datos de las tablas de prioridades y esfuerzos. En el diagrama de CdU unimos a todos los actores el CdU de “Acceder al sistema mediante un software” y hemos relacionado mediante herencia los actores con el usuario.
 
  
+## Sesion 4 
+### 15 – Nov - 2021 
+ Elegidas del M.03.01.v.1.10 al menos 3 características de calidad, las cuales han sido usabilidad, seguridad, portabilidad y fiabilidad.
 
-Poner en la wiki que modelo de calidad se elige, las 3 caracteristicas explicadas y en lo que afecta al proyecto (replanificar,..) y el por que ha habido que hacerlo 
+ 
+## Sesion 5 
+### 17 – Nov - 2021
+ Se ha realizado la tabla de la planificación PUD, teniendo en cuenta la tabla de suposiciones de horas de esfuerzo.
+
+ 
+## Sesion 6 
+### 18 - Nov – 2021
+ Terminada la tabla general del PUD, con los costes y duración de cada iteración, así como la agenda del proyecto donde se expone en un calendario los períodos que ocupa cada iteración. Por lo tanto, la planificación PUD del proyecto queda terminada.
+
+ 
+## Sesion 7 
+### 23 – Nov – 2021
+ Se han comenzado a realizar las características de calidad, explicándolas y defendiendo por qué motivos las vamos a implementar y como lo vamos a hacer.
+
+ 
+## Sesion 8 
+### 25 – Nov – 2021 
+ Finalizado lo referente al modelo de calidad: usabilidad, seguridad, portabilidad y fiabilidad están acabadas. Además, se ha explicado cómo afectaría la calidad a la planificación y desarrollo del proyecto.
+ 
+
+## Sesion 9
+ 
