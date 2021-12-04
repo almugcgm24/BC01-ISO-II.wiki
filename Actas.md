@@ -48,5 +48,5 @@
 
 ## Sesión 10 
 ### 4 – Dic – 2021 
-Terminando el Diagrama de Clases, haciendo la parte de persistencia, implementando el agente, además hemos revisado la parte de dominio y hemos revisado la clase estadística. También para finalizar estamos haciendo las relaciones entre las clases. 
+Terminamos el Diagrama de Clases, haciendo la parte de persistencia, implementando el agente, además hemos revisado la parte de dominio y hemos revisado la clase estadística. También para finalizar estamos haciendo las relaciones entre las clases e implementado las clases de presentación. 
  
