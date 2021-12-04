@@ -7,7 +7,7 @@ Caballero Muñoz-Reja, que actuarán de intermediarios con el personal hospitala
 Haz click [aquí](https://pruebasaluuclm-my.sharepoint.com/:f:/g/personal/almuna_gomez_alu_uclm_es/EnFUZbng9yRKqkg1Wc_bUzUBQ0cSqfy4fI4Gey317Bk0Vg?e=IscBnn) para acceder a los archivos situados en el OneDrive del equipo.
 
 ## Integrantes
-Componentes del grupo BC01: 
+Los componentes del equipo de trabajo BC01 encargados de desarrollar este sistema son: 
 * David Arias Escribano
 * Patricia Díez Herguido
 * Almudena Gómez-Carreño García-Moreno
