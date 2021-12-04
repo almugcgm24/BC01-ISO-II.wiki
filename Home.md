@@ -4,8 +4,7 @@
 A continuación, se exponen los diferentes apartados que posee nuestro proyecto, entre los que se encuentran las Actas, que recogen las diferentes reuniones y sesiones de trabajo que hemos llevado a cabo, y los apartados donde se encontrarán los diferentes archivos, tanto de Excel, de texto o de código. Para dirigirte a una determinada sección de la Wiji, pulse el enlace correspondiente en el índice. Los clientes de nuestro sistema serán los profesores del laboratorio de la asignatura ISO II, es decir, Ana Isabel Gómez Carretero e Ismael
 Caballero Muñoz-Reja, que actuarán de intermediarios con el personal hospitalario al que se comercializará el sistema.
 
-Haz click en el enlace siguiente para acceder a los archivos situados en el OneDrive del equipo:
-https://pruebasaluuclm-my.sharepoint.com/:f:/g/personal/almuna_gomez_alu_uclm_es/EnFUZbng9yRKqkg1Wc_bUzUBQ0cSqfy4fI4Gey317Bk0Vg?e=MrZWDf
+Haz click [aquí](https://pruebasaluuclm-my.sharepoint.com/:f:/g/personal/almuna_gomez_alu_uclm_es/EnFUZbng9yRKqkg1Wc_bUzUBQ0cSqfy4fI4Gey317Bk0Vg?e=MrZWDf) para acceder a los archivos situados en el OneDrive del equipo.
 
 ## Integrantes
 Componentes del grupo BC01: 
