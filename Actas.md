@@ -44,4 +44,9 @@
 ## Sesion 9
 ### 1 – Dic – 2021 
  Comenzamos a implementar el Diagrama de Clases y también realizamos la Gestión de la Configuración del proyecto.
+
+
+## Sesión 10 
+### 4 – Dic – 2021 
+Terminando el Diagrama de Clases, haciendo la parte de persistencia, implementando el agente, además hemos revisado la parte de dominio y hemos revisado la clase estadística. También para finalizar estamos haciendo las relaciones entre las clases. 
  
