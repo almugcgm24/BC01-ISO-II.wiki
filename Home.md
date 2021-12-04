@@ -3,6 +3,13 @@
 ## Disclaimer
 
 ## Integrantes
+Componentes del grupo BC01: 
+* David Arias Escribano
+* Patricia Díez Herguido
+* Almudena Gómez-Carreño García-Moreno
+* Isabel del Rosario González Vega
+* Ana Martín Serrano
+* José Miguel Moreno García
 
 ## Indice de la wiki
 
