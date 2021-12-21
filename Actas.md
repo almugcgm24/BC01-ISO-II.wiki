@@ -48,5 +48,25 @@
 
 ## Sesión 10 
 ### 4 – Dic – 2021 
-Terminamos el Diagrama de Clases, haciendo la parte de persistencia, implementando el agente, además hemos revisado la parte de dominio y hemos revisado la clase estadística. También para finalizar estamos haciendo las relaciones entre las clases e implementado las clases de presentación. 
+Terminamos el Diagrama de Clases, haciendo la parte de persistencia, implementando el agente, además hemos revisado la parte de dominio y hemos revisado la clase estadística. También para finalizar hemos establecido las relaciones entre las clases e implementado las clases de presentación. 
+
+
+## Sesión 11 
+### 10 – Dic – 2021 
+Hemos realizado la generación de código de forma automática empleando Visual Paradigm, para así obtener un esquema del código del proyecto. 
+
+
+## Sesión 12 
+### 14 – Dic – 2021 
+Comenzamos la gestión de las dependencias empleando Maven, generando el pom y las carpetas correspondientes en el proyecto. Además, se ha aprovechado también para incluir el junit como dependencia, y poder comenzar a realizar las pruebas en la siguiente sesión.
+
+
+## Sesión 13 
+### 17 – Dic – 2021 
+Se comienza la parte de realizar las pruebas del proyecto, comenzando por intentar generar tests eficientes sobre los ejercicios del trabajo de teoría, definiendo antes de nada los valores de prueba y las distintas clases de equivalencia que vamos a emplear, para así formar los casos de prueba correspondientes. 
+
+
+## Sesión 14 
+### 21 – Dic – 2021 
+Se realiza y perfecciona todo lo relacionado con la base de datos del sistema del Sescam, para poder garantizar la persistencia de los datos. 
  
