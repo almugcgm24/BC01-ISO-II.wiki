@@ -69,4 +69,9 @@ Se comienza la parte de realizar las pruebas del proyecto, comenzando por intent
 ## Sesión 14 
 ### 21 – Dic – 2021 
 Se realiza y perfecciona todo lo relacionado con la base de datos del sistema del Sescam, para poder garantizar la persistencia de los datos. 
+
+
+## Sesión 15 
+### 22 – Dic – 2021 
+Se realizan las pruebas del código de los problemas teóricos y continuamos intentando conectar la base de datos.
  
