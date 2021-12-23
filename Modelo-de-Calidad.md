@@ -9,7 +9,9 @@ En cuanto al modelo de calidad de nuestro proyecto, nos hemos reunido y hemos de
 ## [4. FIABILIDAD](https://github.com/almugcgm24/BC01-ISO-II/wiki/FIABILIDAD)
 
 
-* Para concluir:
+***
+
+Para concluir:
 La implementación de la calidad en nuestro sistema supondrá en la planificación y desarrollo del mismo revisiones constantes del estado del proyecto, así como la realización de reuniones semanales y mensuales con los involucrados en él para debatir y analizar cómo se está llevando a cabo la incorporación de todas estas características de calidad en el sistema. También, en las etapas de pruebas, se deberán incorporar pruebas adicionales del sistema con el objetivo de ir comprobando cómo se van manifestando dichas características de calidad en el entorno de trabajo y detectar así posibles errores y defectos.
 
 
