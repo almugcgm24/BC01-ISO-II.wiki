@@ -4,7 +4,7 @@ El propósito de esta Gestión de configuración es establecer y proteger la int
 
 Para la gestión del proyecto serán necesarios los conocimientos de los siguientes términos: 
 
-  * **Build:** es la versión operativa del sistema o de un componente que incorpora un subconjunto específico de las capacidades que la versión final deberá tener. Un ejemplo sería una build que incorpore la gestión de las vacunaciones (CdUs 8, 9 y 5). 
+  > **Build:** es la versión operativa del sistema o de un componente que incorpora un subconjunto específico de las capacidades que la versión final deberá tener. Un ejemplo sería una build que incorpore la gestión de las vacunaciones (CdUs 8, 9 y 5). 
 
   * **Baseline:** es la especificación o producto que ha sido formalmente revisado y sobre el que se ha alcanzado un acuerdo, y que, por tanto, sirve de base para futuros desarrollos. Para este trabajo consideraremos como baseline a aquella build que incorpore la implementación de los requisitos con mayor prioridad, en este caso, CdU 1, CdU 7, CdU 2. 
 
