@@ -15,8 +15,11 @@ Los componentes del equipo de trabajo BC01 encargados de desarrollar este sistem
 * Ana Martín Serrano
 * José Miguel Moreno García
 
-## Indice de la wiki
+## Cosas que encontramos en esta wiki:
+Aquí podemos encontrar la información detallada en varios apartados de cómo hemos ido realizando el proyecto, a los cuales podemos acceder desde el menú que se encuentra a la derecha de la pantalla. Dichos apartados son los siguientes:
 
-## Actas
-
+## 1. Actas
 Toda la información sobre las reuniones del equipo y la toma de decisiones se puede encontrar en [Actas](https://github.com/almugcgm24/BC01-ISO-II/wiki/Actas)
+
+## 2. Requisitos del Proyecto
+jaja
