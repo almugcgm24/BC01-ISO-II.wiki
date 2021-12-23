@@ -64,4 +64,4 @@ En este apartado nos encontramos con el diagrama de casos de uso que hemos reali
 Aquí encontramos el diagrama de clases que hemos creado, en este diagrama tenemos las diferentes clases del proyecto. Para acceder a este diagrama pulse en: [Diagrama de Clases](https://pruebasaluuclm-my.sharepoint.com/:u:/r/personal/almuna_gomez_alu_uclm_es/Documents/ISO%20II/LAB%20ISO%20II%20-%20BC01/Visual%20Paradigm/DiagramaClases_labISO2_BC01.vpp?csf=1&web=1&e=y5MeOq)
 
 ## 12. Gestión de la Configuración
-En este apartado tenemos toda la información relacionada con la gestión de la configuración de nuestro proyecto. Para acceder a esta información haga click en: 
+En este apartado tenemos toda la información relacionada con la gestión de la configuración de nuestro proyecto. Para acceder a esta información haga click en: [Gestión de la Configuración](https://github.com/almugcgm24/BC01-ISO-II/wiki/Gesti%C3%B3n-de-la-Configuraci%C3%B3n:)
