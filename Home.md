@@ -72,7 +72,11 @@ En este apartado tenemos toda la información relacionada con la gestión de la 
 A continuación, nos encontramos con el modelo de calidad de nuestro proyecto en el que explicamos aquellas características de calidad que hemos decidido implementar. Para acceder a esta información pulse en: [Modelo de Calidad](https://github.com/almugcgm24/BC01-ISO-II/wiki/Modelo-de-Calidad)
 
 ## 14. Pruebas JUnit
-En cuanto a la parte del testing, hemos realizado tres clases de pruebas con sus correspondientes informes en Jacoco y Surefire, cada una de ellas correspondiendo a cada uno de los tres ejercicios del trabajo teórico II. Para acceder a cada una de estas pruebas, accede a la rama correspondiente del proyecto en Github, existiendo para ello tres ramas, EjercicioTeoricoTesting1, EjercicioTeoricoTesting2 y EjercicioTeoricoTesting3, cada una conteniendo todo lo relacionado con el código y el testing de cada uno de los tres ejercicios del trabajo.
+En cuanto a la parte del testing, hemos realizado tres clases de pruebas con sus correspondientes informes en Jacoco y Surefire, cada una de ellas correspondiendo a cada uno de los tres ejercicios del trabajo teórico II. Para acceder a cada una de estas pruebas, accede al repositorio correspondiente a cada ejercicio 
+* [EjercicioTeoricoTesting1](https://github.com/josemiguelmo2/isoLab_test1)
+* [EjercicioTeoricoTesting2](https://github.com/josemiguelmo2/isoLab_test2)
+* [EjercicioTeoricoTesting3](https://github.com/ams-cmd/EjercicioTeoricoTesting3)
+Cada uno conteniendo todo lo relacionado con el código y el testing de cada uno de los tres ejercicios del trabajo.
 
 ## 15. Proyecto SESCAM
 Respecto al proyecto del Sescam, todo lo relacionado con el código y la base de datos que emplea la versión beta del sistema se encuentra en la rama main, en Github.
