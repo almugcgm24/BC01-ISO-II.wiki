@@ -1,4 +1,4 @@
-* **Introducción **
+* **Introducción**
 
 El propósito de esta Gestión de configuración es establecer y proteger la integridad del proyecto y sus componentes a través de la vida útil del producto, desde la determinación de las necesidades de los usuarios y la definición de los requisitos a través de los procesos de desarrollo, prueba y entrega de un producto, así como durante la instalación, operación, mantenimiento y eventual retirada. 
 
