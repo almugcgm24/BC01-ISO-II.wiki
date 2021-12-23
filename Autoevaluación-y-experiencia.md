@@ -12,7 +12,13 @@ Finalmente, considero que esta práctica me ha sido muy útil e interesante de r
 
 `Patricia Díez Herguido`
 
-Opinión
+Comenzaré hablando de lo que me ha parecido esta práctica diciendo que me ha parecido muy interesante y útil, ya que me ha ayudado bastante a saber cómo funciona una empresa y a cómo organizar y realizar un proyecto de forma correcta. Lo que más útil me ha parecido ha sido el control de versiones debido a que es algo que nos ayuda mucho a la hora de encontrar cuándo corregimos una parte concreta del proyecto en el caso de que necesitemos volver atrás por un fallo. También me ha gustado mucho la realización del proceso unificado de desarrollo, ya que es algo muy útil a la hora de realizar un proyecto.
+
+En cuanto a la realización de esta práctica tengo que decir que ha sido bastante ameno e interesante, aunque se nos presentaron varias dificultades a los largo del proyecto, el problema más destacable ocurrió al desarrollar el testing de la práctica, ya que no teníamos muy claro cómo hacerlo y tuvimos muchas dificultades con eclipse.
+
+Respecto a mis compañeros no tengo nada negativo que decir, ya que todos han puesto de su parte y han hecho que la realización de esta práctica sea mucho más fácil y divertida.
+
+Por último, si tuviera que calificar nuestra práctica nos pondría una nota entre un 9 y un 10 debido a que considero que hemos dedicado mucho esfuerzo y está bastante completa.
 
 `Isabel del Rosario González Vega`
 
