@@ -6,6 +6,6 @@ En cuanto al modelo de calidad de nuestro proyecto, nos hemos reunido y hemos de
 
 ## 3. PORTABILIDAD
 
-## 4. FIABILIDAD
+## [4. FIABILIDAD](https://github.com/almugcgm24/BC01-ISO-II/wiki/FIABILIDAD)
 
 (Para acceder a la información de cualquiera de las características anteriores pulsa en el nombre.)
