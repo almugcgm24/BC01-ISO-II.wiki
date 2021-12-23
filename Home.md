@@ -70,4 +70,4 @@ En este apartado tenemos toda la información relacionada con la gestión de la 
 A continuación, nos encontramos con el modelo de calidad de nuestro proyecto en el que explicamos aquellas características de calidad que hemos decidido implementar. Para acceder a esta información pulse en: [Modelo de Calidad](https://github.com/almugcgm24/BC01-ISO-II/wiki/Modelo-de-Calidad)
 
 ## 14. Autoevaluación y experiencia
-Por último, en este apartado explicaremos la opinión de cada uno de los integrantes de este grupo sobre lo que hemos aprendido y cómo hemos trabajado. Si quiere acceder a esta información pulse en: 
+Por último, en este apartado explicaremos la opinión de cada uno de los integrantes de este grupo sobre lo que hemos aprendido y cómo hemos trabajado. Si quiere acceder a esta información pulse en: [Autoevaluación y experiencia](https://github.com/almugcgm24/BC01-ISO-II/wiki/Autoevaluaci%C3%B3n-y-experiencia)
