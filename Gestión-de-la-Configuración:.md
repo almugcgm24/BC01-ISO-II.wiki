@@ -29,26 +29,32 @@
   anterior se incrementa “M”, mientras que “p” será para “patch” que es para los 
   arreglos de tipo leve de una versión. Se creará una versión alpha, beta y una final a 
   la que se llamará (p.e.) Release 1.0.0.
+
   Cada una de las versiones se corresponderá con un ciclo del proyecto, por lo tanto, se 
   llevará a cabo un ciclo completo para el desarrollo de cada una de las nuevas 
   versiones. Cada versión implementara una nueva funcionalidad siendo flexible esta     
   cantidad en consideración con su complejidad.
+
   Sobre herramientas de las que se conozcan los principios básicos de su uso y que estén 
   a nuestra disposición, haríamos uso de Visual Studio Code para desarrollar el proyecto 
   utilizando el lenguaje de programación Java, en concreto utilizaríamos su versión 8, 
   también será necesario el paquete de herramientas Java Development Kit.
+
   Será igualmente necesario el uso de la herramienta de gestión y creación de proyectos 
   Maven que, además, ayudará al control de las dependencias del código. En cuanto a los 
   modelos a desarrollar en las fases de Análisis-Diseño se construirán por medio de las 
   herramientas que nos suministra Visual Paradigm en su versión 16.0.2.
+
   Se hará uso de la plataforma GitHub como repositorio para alojar el proyecto, 
   utilizándolo, como un punto común donde puedan acceder todos los integrantes 
   implicados en el proyecto.
+
   Por último, utilizaremos el branching típico de GitHub. Crearemos una rama “develop” 
   en la que cada uno de los integrantes podrá ir incorporando diferentes características 
   que se vayan desarrollando, de esta rama "develop” surgirán varias ramas “features”, 
   en las cuales se desarrollarán todas las características que irán incorporando a la 
   rama “develop”.
+
   Finalmente, para el arreglo de problemas menores que vayan surgiendo, se crearán ramas 
   “bugfix” y “hotfix”. Todo el trabajo se incluirá finalmente en la rama inicial 
   “master”.
