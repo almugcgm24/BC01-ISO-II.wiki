@@ -24,4 +24,5 @@ Toda la información sobre las reuniones del equipo y la toma de decisiones se p
 ## 2. Requisitos del Proyecto
 En este apartado encontraremos los requisitos que hemos obtenido del enunciado de proyecto. Para acceder a ellos pulsa en: [requisitos funcinales del proyectos](https://github.com/almugcgm24/BC01-ISO-II/wiki/Requisitos-del-Proyecto)
 
-## 3. 
+## 3. Suposiciones y aclaraciones
+A continuación, explicaremos las suposiciones y aclaraciones que hemos tenido en cuenta a la hora de realizar el proyecto. Si desea consultarlas pulsa en: 
