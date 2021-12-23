@@ -26,3 +26,6 @@ En este apartado encontraremos los requisitos que hemos obtenido del enunciado d
 
 ## 3. Suposiciones y aclaraciones
 A continuación, explicaremos las suposiciones y aclaraciones que hemos tenido en cuenta a la hora de realizar el proyecto. Si desea consultarlas pulsa en: [suposiciones y aclaraciones](https://github.com/almugcgm24/BC01-ISO-II/wiki/Suposiciones-y-aclaraciones)
+
+## 4. Tabla de prioridades
+Aquí podemos ver las prioridades que les hemos dado a los Casos de Uso para poder llevar a cabo luego la tabla PUD. Para poder acceder a esta información pulsa en: 
