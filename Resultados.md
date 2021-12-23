@@ -3,7 +3,7 @@
 [![Whats-App-Image-2021-12-23-at-21-55-28.jpg](https://i.postimg.cc/wvHJbgyx/Whats-App-Image-2021-12-23-at-21-55-28.jpg)](https://postimg.cc/67jy8sfF)
 
   * JaCoCo
-[![jacoco1-copia-Whats-App-Image-2021-12-23-at-21-55-43.jpg](https://i.postimg.cc/QCzFs3tT/jacoco1-copia-Whats-App-Image-2021-12-23-at-21-55-43.jpg)](https://postimg.cc/Lgz9BGj9)
+[![Captura.jpg](https://i.postimg.cc/GpPzpMv2/Captura.jpg)](https://postimg.cc/3yR2SFS5)
 [![Surefire1-parte2-Whats-App-Image-2021-12-23-at-22-08-34.jpg](https://i.postimg.cc/rpzFVHBG/Surefire1-parte2-Whats-App-Image-2021-12-23-at-22-08-34.jpg)](https://postimg.cc/rdXLgfFz)
 
 * Informe pruebas ejercicio 2
