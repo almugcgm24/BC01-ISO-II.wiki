@@ -68,10 +68,15 @@ Se comienza la parte de realizar las pruebas del proyecto, comenzando por intent
 
 ## Sesión 14 
 ### 21 – Dic – 2021 
-Se realiza y perfecciona todo lo relacionado con la base de datos del sistema del Sescam, para poder garantizar la persistencia de los datos. 
+Se realiza y perfecciona todo lo relacionado con la base de datos del sistema del Sescam, para poder garantizar la persistencia de los datos. Además, se realiza la clase main con la funcionalidad de la versión beta del sistema Sescam.
 
 
 ## Sesión 15 
 ### 22 – Dic – 2021 
-Se realizan las pruebas del código de los problemas teóricos y continuamos intentando conectar la base de datos.
+Se realizan las pruebas del código de los tres problemas teóricos mediante junit y conseguimos conectar la base de datos del sistema del Sescam.
+
+
+## Sesión 16 
+### 23 – Dic – 2021 
+Se terminan las pruebas junit del código de los tres problemas teóricos y generamos el informe de cobertura con Jacoco y Surefire.
  
