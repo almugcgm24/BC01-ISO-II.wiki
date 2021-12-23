@@ -1,1 +1,0 @@
-/Users/isabelgonzalez/Downloads/WhatsApp Image 2021-12-23 at 13.07.29.jpeg
