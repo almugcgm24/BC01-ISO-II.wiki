@@ -10,6 +10,7 @@ Para la gestión del proyecto serán necesarios los conocimientos de los siguien
 
   3. **Change Request:** es una petición por parte de un cliente interno o externo para hacer un cambio a la línea base de la configuración. Las peticiones de cambios deben ser evaluadas y aprobadas por el Consejo de Control de Configuración. 
 
+
 * **Criterios para la identificación de los elementos de configuración a los cuales el CM será aplicado**
 
 En cuanto al versionado, los cambios se verán aplicados por cada versión que vayamos originando. Se aplica una versión de semántica del tipo M.m.p donde para cambios de funcionalidad que son compatibles con la versión anterior se incrementa “m” y para los cambios más importantes donde se encuentra difícil la compatibilidad con la versión anterior se incrementa “M”, mientras que “p” será para “patch” que es para los arreglos de tipo leve de una versión. Se creará una versión alpha, beta y una final a la que se llamará (p.e.) Release 1.0.0. 
