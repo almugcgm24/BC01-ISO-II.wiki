@@ -48,4 +48,8 @@ Por último, tengo que decir que todos mis compañeros han trabajado mucho en el
 
 `José Miguel Moreno García`
 
-Opinión
+Esta practica ha sido una forma de hacernos ver cómo llevar a cabo un proyecto de desarrollo software trabajando nosotros “solos”. Al principio nos fue bien, pero con forme íbamos avanzando e iban pasando los días se nos hizo el proyecto un poco cuesta arriba, surgiéndonos errores y problemas que parecían interminables, pero después de trabajar juntos y en grupo, y emplear horas diarias pudimos resolver esos problemas y errores. 
+
+Destaco sobre todo la costosa parte del testing, ya que no sabíamos cómo llevarlo a cabo y eso nos produjo muchos problemas y perdimos una gran cantidad de tiempo. Fue una parte que no entendíamos muy bien, pero dejando de lado todo esto, me parece interesante el proyecto y la forma como está enfocado. 
+
+Finalmente comentar que estoy muy contento con mi grupo de trabajo, ya que todos hemos puesto de nuestra parte a la hora de realizar esta práctica y han hecho que todo sea mucho más ameno. Si tuviera que evaluar nuestro proyecto yo diría que tenemos entre un 9'5 y un 10 debido a que creo que está muy completo y hemos puesto en práctica todos nuestros conocimientos sobre la asignatura.
