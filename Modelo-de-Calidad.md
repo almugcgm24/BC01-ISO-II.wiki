@@ -2,7 +2,7 @@ En cuanto al modelo de calidad de nuestro proyecto, nos hemos reunido y hemos de
 
 ## [1. USABILIDAD](https://github.com/almugcgm24/BC01-ISO-II/wiki/USABILIDAD)
 
-## 2. [SEGURIDAD](https://github.com/almugcgm24/BC01-ISO-II/wiki/Seguridad)
+## [2. SEGURIDAD](https://github.com/almugcgm24/BC01-ISO-II/wiki/Seguridad)
 
 ## 3. PORTABILIDAD
 
