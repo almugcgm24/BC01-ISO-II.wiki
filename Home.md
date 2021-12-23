@@ -56,3 +56,6 @@ A continuación, tenemos la tabla general del proyecto en la cual encontramos la
 
 ## 9. Tabla PUD
 En cuanto al proceso unificado de desarrollo hemos realizado una tabla con toda la información necesaria de cada iteración. Esta tabla se puede ver pulsando: [Tabla PUD](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/Documents/ISO%20II/LAB%20ISO%20II%20-%20BC01/TABLAS%20por%20separado/TABLA%20PUD.pdf?CT=1640265728500&OR=ItemsView)
+
+## 10. Diagrama de Casos de Uso
+En este apartado nos encontramos con el diagrama de casos de uso que hemos realizado en nuestro proyecto en la que están los actores que interactúan con el programa y las acciones que puede realizar cada uno. Para acceder a este diagrama haga click en: [Diagrama de casos de uso](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/_layouts/15/onedrive.aspx?ct=1640256171750&or=OWA%2DNT&cid=35d49759%2D052c%2Da646%2Dbb8c%2D95835c97584e&id=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2Fimagenes%2FDiagramaCasosDeUso%2EJPG&parent=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2Fimagenes)
