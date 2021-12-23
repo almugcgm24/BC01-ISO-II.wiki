@@ -1,4 +1,4 @@
-¡Bienvenido a la Wiki del equipo BC01!
+[![1-Captura-Photo-Room.png](https://i.postimg.cc/76dyKQc9/1-Captura-Photo-Room.png)](https://postimg.cc/G8FN2zbT)
 
 ## Disclaimer
 A continuación, se exponen los diferentes apartados que posee nuestro proyecto, entre los que se encuentran las Actas, que recogen las diferentes reuniones y sesiones de trabajo que hemos llevado a cabo, y los apartados donde se encontrarán los diferentes archivos, tanto de Excel, de texto o de código. Para dirigirte a una determinada sección de la Wiki, pulse el enlace correspondiente en el índice. Los clientes de nuestro sistema serán los profesores del laboratorio de la asignatura ISO II, es decir, Ana Isabel Gómez Carretero e Ismael
