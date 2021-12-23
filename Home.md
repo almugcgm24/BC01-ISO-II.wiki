@@ -53,3 +53,6 @@ En este apartado, tenemos la agenda del proyecto en la que encontramos cuanto ti
 
 ## 8. Tabla general
 A continuación, tenemos la tabla general del proyecto en la cual encontramos la información relacionada con las iteraciones del proyecto. Si quieres ver la tabla haz click en: [Tabla principal](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/Documents/ISO%20II/LAB%20ISO%20II%20-%20BC01/TABLAS%20por%20separado/TABLA%20GENERAL.pdf?CT=1640265555275&OR=ItemsView)
+
+## 9. Tabla PUD
+En cuanto al proceso unificado de desarrollo hemos realizado una tabla con toda la información necesaria de cada iteración. Esta tabla se puede ver pulsando: [Tabla PUD](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/Documents/ISO%20II/LAB%20ISO%20II%20-%20BC01/TABLAS%20por%20separado/TABLA%20PUD.pdf?CT=1640265728500&OR=ItemsView)
