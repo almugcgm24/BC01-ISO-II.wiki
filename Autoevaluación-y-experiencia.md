@@ -1,7 +1,19 @@
 En esta página explicamos la autoevaluación de cada integrante y hablaremos de la experiencia de cada uno a la hora de realizar este proyecto.
 
-> fsrfsf
+`David Arias Escribano`
+Opinión de David
 
-`fvfbsbszfb`
+`Patricia Díez Herguido`
+Opinión
 
-adawd
+`Isabel del Rosario González Vega`
+Opinión
+
+`Almudena Gómez-Carreño García-Moreno`
+Opinión
+
+`Ana Martín Serrano`
+Opinión
+
+`José Miguel Moreno García`
+Opinión
