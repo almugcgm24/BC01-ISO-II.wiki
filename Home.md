@@ -46,4 +46,4 @@ En cuanto al número de iteraciones hemos determinado que, además de las iterac
 
 ## 6. Tabla de esfuerzo estimado
 A continuación, presentamos una tabla donde se recogen las diferentes estimaciones de horas de esfuerzo que hemos asignado a la realización de cada caso de uso según las distintas etapas en la realización de estos:
-![Tabla de Esfuerzo Estimado](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2Fimagenes%2FtablaEsfuerzoEstimado%2EJPG&parent=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2Fimagenes)
+[Tabla de Esfuerzo Estimado](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2Fimagenes%2FtablaEsfuerzoEstimado%2EJPG&parent=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2Fimagenes)
