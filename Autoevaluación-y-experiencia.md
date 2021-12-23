@@ -24,6 +24,8 @@ Respecto a mis compañeros no tengo nada negativo que decir, ya que todos han pu
 
 Por último, si tuviera que calificar nuestra práctica nos pondría una nota entre un 9 y un 10 debido a que considero que hemos dedicado mucho esfuerzo y está bastante completa.
 
+***
+
 `Isabel del Rosario González Vega`
 
 Respecto a la práctica considero que ha sido muy enriquecedora a la vez que abrumadora, ya que he aprendido mucho realizándola y opino que es un proyecto necesario para poder comprender de forma adecuada el correcto funcionamiento de una empresa y el desarrollo de un proyecto software. Por otra parte, me ha parecido bastante complejo debido a que había partes en las que no entendíamos muy bien cómo realizarlas correctamente, por ejemplo, en la parte de las pruebas, en la cual tuvimos muchos problemas y nos contó bastante solucionarlos, esto, a parte de esfuerzo, nos llevó mucho tiempo que nos hubiese gustado emplear en realizar la parte opcional del proyecto.
@@ -34,6 +36,8 @@ En cuanto a mis compañeros solo tengo que decir que todos hemos colaborado y ap
 
 Finalmente, considero que nuestra nota estaría entre un 9 y un 10 porque nuestro proyecto está muy completo.
 
+***
+
 `Almudena Gómez-Carreño García-Moreno - Coordinadora`
 
 Este trabajo me ha resultado muy útil, ya que se nos pide realizar el desarrollo completo de un proyecto, por lo que, se este modo, he podido comprender mucho mejor cómo funciona una empresa de desarrollo software y también he podido poner en práctica conocimientos que ya había adquirido en asignaturas anteriores.
@@ -42,6 +46,8 @@ En cuanto a la realización de esta práctica tengo que decir que me ha parecido
 
 Para acabar tengo que mencionar que mis compañeros han hecho que esta práctica sea mucho más divertida y gracias al esfuerzo de todos hemos conseguido terminarla. Si tuviera que calificarnos yo nos pondría un 9'5 o un 10 ya que está bastante conseguido.
 
+***
+
 `Ana Martín Serrano`
 
 En este proyecto he aprendido mucho sobre el desarrollo de los productos software y cómo trabaja una empresa software. También he puesto en práctica todos los conocimientos que he adquirido en esta asignatura, lo cual me ha ayudado bastante a afianzarlos y comprenderlos mucho mejor.
@@ -49,6 +55,8 @@ En este proyecto he aprendido mucho sobre el desarrollo de los productos softwar
 En cuanto al desarrollo de esta práctica tengo que decir que me ha resultado tan interesante como complejo, ya que he aprendido muchas cosas y herramientas nuevas, como por ejemplo github, pero también nos ha costado comprender cómo realizar ciertas partes del proyecto, lo que ha provocado que tardemos más de lo esperado en algunas partes. También se nos han presentado diferentes dificultades durante el desarrollo de esta práctica, por ejemplo, en la parte del testing, en la cual tuvimos muchos problemas con eclipse y no sabíamos cómo solucionarlos, por lo que nos retrasamos bastante en el proyecto.
 
 Por último, tengo que decir que todos mis compañeros han trabajado mucho en el proyecto y todos nos hemos esforzado todo lo que hemos podido y hemos empleado todos nuestros conocimientos en la realización de esta práctica. En mi opinión nuestro proyecto tendría un 9,5 debido a que considero que está muy bien y hemos conseguido los objetivos de la práctica.
+
+***
 
 `José Miguel Moreno García`
 
