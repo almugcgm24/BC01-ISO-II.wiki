@@ -40,7 +40,11 @@ Para acabar tengo que mencionar que mis compañeros han hecho que esta práctica
 
 `Ana Martín Serrano`
 
-Opinión
+En este proyecto he aprendido mucho sobre el desarrollo de los productos software y cómo trabaja una empresa software. También he puesto en práctica todos los conocimientos que he adquirido en esta asignatura, lo cual me ha ayudado bastante a afianzarlos y comprenderlos mucho mejor.
+
+En cuanto al desarrollo de esta práctica tengo que decir que me ha resultado tan interesante como complejo, ya que he aprendido muchas cosas y herramientas nuevas, como por ejemplo github, pero también nos ha costado comprender cómo realizar ciertas partes del proyecto, lo que ha provocado que tardemos más de lo esperado en algunas partes. También se nos han presentado diferentes dificultades durante el desarrollo de esta práctica, por ejemplo, en la parte del testing, en la cual tuvimos muchos problemas con eclipse y no sabíamos cómo solucionarlos, por lo que nos retrasamos bastante en el proyecto.
+
+Por último, tengo que decir que todos mis compañeros han trabajado mucho en el proyecto y todos nos hemos esforzado todo lo que hemos podido y hemos empleado todos nuestros conocimientos en la realización de esta práctica. En mi opinión nuestro proyecto tendría un 9,5 debido a que considero que está muy bien y hemos conseguido los objetivos de la práctica.
 
 `José Miguel Moreno García`
 
