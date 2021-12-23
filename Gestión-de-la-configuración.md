@@ -9,7 +9,7 @@ Para la gestión del proyecto serán necesarios los conocimientos de los siguien
   2. **Baseline:** es la especificación o producto que ha sido formalmente revisado y sobre el que se ha alcanzado un acuerdo, y que, por tanto, sirve de base para futuros desarrollos. Para este trabajo consideraremos como baseline a aquella build que incorpore la implementación de los requisitos con mayor prioridad, en este caso, CdU 1, CdU 7, CdU 2. 
 
   3. **Change Request:** es una petición por parte de un cliente interno o externo para hacer un cambio a la línea base de la configuración. Las peticiones de cambios deben ser evaluadas y aprobadas por el Consejo de Control de Configuración. 
-
+__
 
 * **Criterios para la identificación de los elementos de configuración a los cuales el CM será aplicado**
 
