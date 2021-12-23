@@ -1,4 +1,4 @@
-# ¡Bienvenido a la Wiki del equipo BC01!
+¡Bienvenido a la Wiki del equipo BC01!
 
 ## Disclaimer
 A continuación, se exponen los diferentes apartados que posee nuestro proyecto, entre los que se encuentran las Actas, que recogen las diferentes reuniones y sesiones de trabajo que hemos llevado a cabo, y los apartados donde se encontrarán los diferentes archivos, tanto de Excel, de texto o de código. Para dirigirte a una determinada sección de la Wiki, pulse el enlace correspondiente en el índice. Los clientes de nuestro sistema serán los profesores del laboratorio de la asignatura ISO II, es decir, Ana Isabel Gómez Carretero e Ismael
@@ -49,4 +49,4 @@ A continuación, presentamos una tabla donde se recogen las diferentes estimacio
 [Tabla de Esfuerzo Estimado](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2Fimagenes%2FtablaEsfuerzoEstimado%2EJPG&parent=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2Fimagenes)
 
 ## 7. Agenda
-En este apartado, tenemos la agenda del proyecto en la que encontramos cuanto tiempo tardaremos en cada iteración y finalmente la fecha en la que se terminará el proyecto. Para ver la agentada pulse en: 
+En este apartado, tenemos la agenda del proyecto en la que encontramos cuanto tiempo tardaremos en cada iteración y finalmente la fecha en la que se terminará el proyecto. Para ver la agentada pulse en: [agenda](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/_layouts/15/onedrive.aspx?ct=1640256171750&or=OWA%2DNT&cid=35d49759%2D052c%2Da646%2Dbb8c%2D95835c97584e&id=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2FTABLAS%20por%20separado%2FAGENDA%2Epdf&parent=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2FTABLAS%20por%20separado)# 
