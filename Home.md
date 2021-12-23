@@ -69,5 +69,11 @@ En este apartado tenemos toda la información relacionada con la gestión de la 
 ## 13. Modelo de Calidad
 A continuación, nos encontramos con el modelo de calidad de nuestro proyecto en el que explicamos aquellas características de calidad que hemos decidido implementar. Para acceder a esta información pulse en: [Modelo de Calidad](https://github.com/almugcgm24/BC01-ISO-II/wiki/Modelo-de-Calidad)
 
-## 14. Autoevaluación y experiencia
+## 14. Pruebas JUNIC
+En cuanto a la parte del testing, hemos realizado tres clases de pruebas con sus correspondientes informes en Jacoco y Surefire, cada una de ellas correspondiendo a cada uno de los tres ejercicios del trabajo teórico II. Para acceder a cada una de estas pruebas, accede a la rama correspondiente del proyecto en Github, existiendo para ello tres ramas, EjercicioTeoricoTesting1, EjercicioTeoricoTesting2 y EjercicioTeoricoTesting3, cada una conteniendo todo lo relacionado con el código y el testing de cada uno de los tres ejercicios del trabajo.
+
+## 15. Proyecto SESCAM
+Respecto al proyecto del Sescam, todo lo relacionado con el código y la base de datos que emplea la versión beta del sistema se encuentra en la rama main, en Github.
+
+## 16. Autoevaluación y experiencia
 Por último, en este apartado explicaremos la opinión de cada uno de los integrantes de este grupo sobre lo que hemos aprendido y cómo hemos trabajado. Si quiere acceder a esta información pulse en: [Autoevaluación y experiencia](https://github.com/almugcgm24/BC01-ISO-II/wiki/Autoevaluaci%C3%B3n-y-experiencia)
