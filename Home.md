@@ -6,6 +6,8 @@ Caballero Muñoz-Reja, que actuarán de intermediarios con el personal hospitala
 
 Haz click [aquí](https://pruebasaluuclm-my.sharepoint.com/:f:/g/personal/almuna_gomez_alu_uclm_es/EnFUZbng9yRKqkg1Wc_bUzUBQ0cSqfy4fI4Gey317Bk0Vg?e=IscBnn) para acceder a los archivos situados en el OneDrive del equipo.
 
+Para acceder al pdf del proyecto haga click [aquí](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/Documents/ISO%20II/LAB%20ISO%20II%20-%20BC01/LabISO2-BC01.pdf?CT=1640288550384&OR=ItemsView)
+
 ## Integrantes
 Los componentes del equipo de trabajo BC01 encargados de desarrollar este sistema son: 
 * David Arias Escribano
