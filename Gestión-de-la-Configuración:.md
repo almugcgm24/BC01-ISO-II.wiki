@@ -20,7 +20,7 @@
   hacer un cambio a la línea base de la configuración. Las peticiones de cambios deben 
   ser evaluadas y aprobadas por el Consejo de Control de Configuración.
 
-* **Criterios para la identificación de los elementos de configuración a los cuales el CM será aplicado:**
+* ****Criterios para la identificación de los elementos de configuración a los cuales el CM será aplicado:****
 
   En cuanto al versionado, los cambios se verán aplicados por cada versión que vayamos 
   originando. Se aplica una versión de semántica del tipo M.m.p donde para cambios de 
