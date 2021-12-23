@@ -29,3 +29,6 @@ A continuación, explicaremos las suposiciones y aclaraciones que hemos tenido e
 
 ## 4. Tabla de prioridades
 Aquí podemos ver las prioridades que les hemos dado a los Casos de Uso para poder llevar a cabo luego la tabla PUD. Para poder acceder a esta información pulsa en: [tabla de prioridades](https://github.com/almugcgm24/BC01-ISO-II/wiki/Tabla-de-prioridades)
+
+## 5. Iteraciones
+En este apartado, 
