@@ -49,7 +49,7 @@ A continuación, presentamos una tabla donde se recogen las diferentes estimacio
 [Tabla de Esfuerzo Estimado](https://github.com/almugcgm24/BC01-ISO-II/wiki/Tabla-de-Esfuerzo-Estimado)
 
 ## 7. Agenda
-En este apartado, tenemos la agenda del proyecto en la que encontramos cuanto tiempo tardaremos en cada iteración y finalmente la fecha en la que se terminará el proyecto. Para ver la agentada pulse en: [Agenda](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/Documents/ISO%20II/LAB%20ISO%20II%20-%20BC01/TABLAS%20por%20separado/AGENDA.pdf?CT=1640265431385&OR=ItemsView) 
+En este apartado, tenemos la agenda del proyecto en la que encontramos cuanto tiempo tardaremos en cada iteración y finalmente la fecha en la que se terminará el proyecto. Para ver la agentada pulse en: [Agenda](https://github.com/almugcgm24/BC01-ISO-II/wiki/Agenda) 
 
 ## 8. Tabla General
 A continuación, tenemos la tabla general del proyecto en la cual encontramos la información relacionada con las iteraciones del proyecto. Si quieres ver la tabla haz click en: [Tabla Principal](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/Documents/ISO%20II/LAB%20ISO%20II%20-%20BC01/TABLAS%20por%20separado/TABLA%20GENERAL.pdf?CT=1640265555275&OR=ItemsView)
