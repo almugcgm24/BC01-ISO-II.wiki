@@ -28,9 +28,15 @@ Considero que pese a todo el resultado del proyecto ha sido muy positivo y estoy
 
 En cuanto a mis compañeros solo tengo que decir que todos hemos colaborado y aportado todos nuestros conocimientos sobre la asignatura, por lo que al llevar a acabo el proyecto esto nos ha ayudado a que sea mucho más ameno y dinámico.
 
+Finalmente, considero que nuestra nota estaría entre un 9 y un 10 porque nuestro proyecto está muy completo.
+
 `Almudena Gómez-Carreño García-Moreno - Coordinadora`
 
-Opinión
+Este trabajo me ha resultado muy útil, ya que se nos pide realizar el desarrollo completo de un proyecto, por lo que, se este modo, he podido comprender mucho mejor cómo funciona una empresa de desarrollo software y también he podido poner en práctica conocimientos que ya había adquirido en asignaturas anteriores.
+
+En cuanto a la realización de esta práctica tengo que decir que me ha parecido entretenida pero también bastante agotadora, ya que, por una parte, he aprendido muchas cosas nuevas que considero bastante importantes a la hora de trabajar en una empresa, pero, por otra parte, han sido necesarias muchas horas para llevarla a cabo debido a la cantidad de cosas que teníamos que realizar. Además, durante el desarrollo de este proyecto nos han surgido diferentes problemas que han requerido mucho tiempo, por lo que no hemos podido realizar la parte opcional del proyecto, la cual me parece que habría sido muy interesante de llevar a cabo. La parte del proyecto que más tiempo y esfuerzo nos ha costado ha sido la parte del testing debido a que se nos presentaron numerosos problemas y no éramos capaces de solucionarlos.
+
+Para acabar tengo que mencionar que mis compañeros han hecho que esta práctica sea mucho más divertida y gracias al esfuerzo de todos hemos conseguido terminarla. Si tuviera que calificarnos yo nos pondría un 9'5 o un 10 ya que está bastante conseguido.
 
 `Ana Martín Serrano`
 
