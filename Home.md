@@ -31,4 +31,19 @@ A continuación, explicaremos las suposiciones y aclaraciones que hemos tenido e
 Aquí podemos ver las prioridades que les hemos dado a los Casos de Uso para poder llevar a cabo luego la tabla PUD. Para poder acceder a esta información pulsa en: [tabla de prioridades](https://github.com/almugcgm24/BC01-ISO-II/wiki/Tabla-de-prioridades)
 
 ## 5. Iteraciones
-En este apartado, 
+En cuanto al número de iteraciones hemos determinado que, además de las iteraciones inicial y final, tenemos 11 iteraciones, ya que cada iteración representa un Caso de Uso, por lo que, siguiendo la prioridad dada en la tabla a cada uno, las iteraciones van a corresponder a la realización de los siguientes casos de uso:
+* **It 1:** CdU1
+* **It 2:** CdU7
+* **It 3:** CdU2
+* **It 4:** CdU3
+* **It 5:** CdU5
+* **It 6:** CdU8
+* **It 7:** CdU9
+* **It 8:** CdU4
+* **It 9:** CdU10
+* **It 10:** CdU6
+* **It 11:** CdU11
+
+## 6. Tabla de esfuerzo estimado
+A continuación, presentamos una tabla donde se recogen las diferentes estimaciones de horas de esfuerzo que hemos asignado a la realización de cada caso de uso según las distintas etapas en la realización de estos:
+![Tabla de Esfuerzo Estimado](https://pruebasaluuclm-my.sharepoint.com/personal/almuna_gomez_alu_uclm_es/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2Fimagenes%2FtablaEsfuerzoEstimado%2EJPG&parent=%2Fpersonal%2Falmuna%5Fgomez%5Falu%5Fuclm%5Fes%2FDocuments%2FISO%20II%2FLAB%20ISO%20II%20%2D%20BC01%2Fimagenes)
