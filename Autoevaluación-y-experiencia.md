@@ -22,7 +22,11 @@ Por último, si tuviera que calificar nuestra práctica nos pondría una nota en
 
 `Isabel del Rosario González Vega`
 
-Opinión
+Respecto a la práctica considero que ha sido muy enriquecedora a la vez que abrumadora, ya que he aprendido mucho realizándola y opino que es un proyecto necesario para poder comprender de forma adecuada el correcto funcionamiento de una empresa y el desarrollo de un proyecto software. Por otra parte, me ha parecido bastante complejo debido a que había partes en las que no entendíamos muy bien cómo realizarlas correctamente, por ejemplo, en la parte de las pruebas, en la cual tuvimos muchos problemas y nos contó bastante solucionarlos, esto, a parte de esfuerzo, nos llevó mucho tiempo que nos hubiese gustado emplear en realizar la parte opcional del proyecto.
+
+Considero que pese a todo el resultado del proyecto ha sido muy positivo y estoy muy contenta con mi trabajo y con el de mis compañeros, ya que hemos empleado mucho esfuerzo en él.
+
+En cuanto a mis compañeros solo tengo que decir que todos hemos colaborado y aportado todos nuestros conocimientos sobre la asignatura, por lo que al llevar a acabo el proyecto esto nos ha ayudado a que sea mucho más ameno y dinámico.
 
 `Almudena Gómez-Carreño García-Moreno - Coordinadora`
 
