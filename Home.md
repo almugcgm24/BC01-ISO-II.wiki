@@ -65,3 +65,5 @@ Aquí encontramos el diagrama de clases que hemos creado, en este diagrama tenem
 
 ## 12. Gestión de la Configuración
 En este apartado tenemos toda la información relacionada con la gestión de la configuración de nuestro proyecto. Para acceder a esta información haga click en: [Gestión de la Configuración](https://github.com/almugcgm24/BC01-ISO-II/wiki/Gesti%C3%B3n-de-la-Configuraci%C3%B3n:)
+
+## 13. Modelo de Calidad
