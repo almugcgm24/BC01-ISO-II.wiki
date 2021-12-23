@@ -88,7 +88,7 @@ Respecto al proyecto del Sescam, todo lo relacionado con el código y la base de
 * Para la definición de los **Valores de Prueba** hemos escogido los valores que consideramos que podrían generar más conflicto.
 * La **estrategia seguida** para realizar estos Casos de Prueba ha sido Each-Use.
 * Para solucionar los errores en los test tuvimos que definir en algunos casos valores por defecto dado que en el código original se solicitan por teclado. 
-Si desea ver las imágenes de los test JaCoCo y Surefire pulse aquí
+Si desea ver las imágenes de los test JaCoCo y Surefire pulse [aquí](https://github.com/almugcgm24/BC01-ISO-II/wiki/Resultados)
 
 ## 17. Autoevaluación y experiencia
 Por último, en este apartado explicaremos la opinión de cada uno de los integrantes de este grupo sobre lo que hemos aprendido y cómo hemos trabajado. Si quiere acceder a esta información pulse en: [Autoevaluación y experiencia](https://github.com/almugcgm24/BC01-ISO-II/wiki/Autoevaluaci%C3%B3n-y-experiencia)
