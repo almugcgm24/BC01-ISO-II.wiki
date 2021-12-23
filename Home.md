@@ -22,4 +22,4 @@ Aquí podemos encontrar la información detallada en varios apartados de cómo h
 Toda la información sobre las reuniones del equipo y la toma de decisiones se puede encontrar en [Actas](https://github.com/almugcgm24/BC01-ISO-II/wiki/Actas)
 
 ## 2. Requisitos del Proyecto
-jaja
+En este apartado encontraremos los requisitos que hemos obtenido del enunciado de proyecto. Para acceder a ellos pulsa en: [Requisitos](https://github.com/almugcgm24/BC01-ISO-II/wiki/Requisitos-del-Proyecto)
